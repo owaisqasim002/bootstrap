@@ -1,0 +1,1488 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-font: 'Poppins', sans-serif;
+    --secondary-color: rgb(20, 223, 54);
+}
+
+.header {
+   position: absolute;
+    width: 100%;
+    top: 2rem;
+    z-index: 2;
+    
+}
+
+.header .navbar {
+    background: url(image/header-bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    padding: 2rem 5rem; 
+}
+
+.header .navbar-nav .nav-link {
+  color: whitesmoke;
+  text-transform: uppercase;
+    font-size: 1.4rem;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    margin: 0 0.4rem;
+    font-family: var(--primary-font);
+}
+
+.header .navbar-nav .nav-link:hover,
+.header .navbar-nav .nav-link.active {
+        color: var(--secondary-color);
+}
+
+/* If you want to style the toggler icon (Bootstrap uses an SVG background),
+   it's often easier to style an <i> or <span> inside the button when using
+   a font icon. Leave default for Bootstrap SVG toggler. */
+
+/* Style Font Awesome toggler icon */
+.navbar-toggler .navbar-toggler-icon,
+.navbar-toggler i.navbar-toggler-icon {
+    color: #ffffff;
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+@media (max-width: 576px) {
+    .header .navbar-nav .nav-link {
+        font-size: 1rem;
+        padding: 0.4rem 0.6rem;
+    }
+    .header .navbar {
+        padding: 1rem;
+    }
+}
+
+.header .header-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.header .header-right .phone_no {
+    color: var(--secondary-color);
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.header-scrolled {
+    position: fixed;
+    top: -0.4rem;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 1320px;
+    margin: auto;
+    z-index: 999;
+    transition: 0.3s all ease-in-out;
+}
+
+@media (max-width:1170px) {
+
+
+.section-subtitle {
+    max-width: 60%;
+}
+
+.header .navbar {
+    background-size: cover;
+    padding: 2rem;
+}
+
+.header .navbar-nav {
+    margin-top: 2rem;
+}
+
+.header .navbar-nav .nav-link {
+    padding: 0.2rem 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.header .header-right span {
+      padding: 0.2rem 0.5rem;
+}
+
+}
+
+
+.hero-section {
+    background: url(image/Banner-1.jpg); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 90vh;
+}
+
+
+.hero-section .carousel-item{
+    padding: 3rem 0;
+    height: 90vh;
+}
+
+.hero-section .carousel-caption {
+    top: 30%;
+    bottom: 0;
+    left: 3%;
+    text-align: left;
+    width: 100%;
+}
+
+.hero-section .carousel-caption h3 {
+    padding: 0.5rem 1.rem;
+    background: rgb(36, 36, 73);
+    display: inline;
+}
+
+.hero-section .carousel-caption p{
+    max-width: 30rem;
+    margin-bottom: 2rem;
+    color: #000;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.hero-section .carousel-caption h1 {
+    padding: 0.5rem 1.rem;
+    color: #000;
+}
+
+
+ .hero-section .carousel-caption a {
+    background: green;
+    color: #fff;
+    box-shadow: 2px 2px 5px #00000056;
+    display: inline;
+    padding: 8px 30px;
+    margin: 30px 0;
+    border-radius: 30px;
+    transition: background 0.5;
+ }
+
+
+@media ( max-width:767px) {
+    .section-subtitle {
+        max-width: 80%;
+    }
+
+    .hero-section {
+        min-height: 70vh;
+    }
+
+    
+.hero-section .carousel-item{
+    height: 70vh;
+}
+}
+
+
+
+
+/* Base Styles for the entire section */
+.features-section {
+    font-family: Arial, sans-serif;
+    padding: 40px 0;
+    text-align: center;
+    background-color: #ffffff; /* White background */
+}
+
+/* Container to center and control the width of the feature boxes */
+.container {
+    display: flex;
+    justify-content: center; /* Center the boxes horizontally */
+    gap: 20px; /* Space between the boxes */
+    max-width: 1200px; /* Max width of the content area */
+    margin: 0 auto; /* Center the container itself */
+    padding: 0 15px; /* Padding on the sides */
+}
+
+/* Individual Feature Box Styling */
+.feature-box {
+    flex-basis: 25%; /* Each box takes 25% of the container width */
+    max-width: 280px; /* Optional max width for each box */
+    padding: 30px 15px;
+    border: 1px solid #e0ffe0; /* Light green border */
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.3s ease;
+}
+
+/* Hover effect on the box */
+.feature-box:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Subtle shadow on hover */
+    background-color: #1A3434;
+    border-color: #1A237E;
+}
+
+/* Styling for the circular icon background */
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    background-color: #f7fff7; /* Very light green/off-white background */
+    border: 1px solid #e0ffe0; /* Light green border */
+    border-radius: 50%; /* Makes it a circle */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    box-shadow: 0 0 0 10px #f0fff0; /* The inner light green ring */
+}
+
+/* Styling for the SVG icons inside the circle */
+.icon-circle svg {
+    width: 35px; /* Size of the icon */
+    height: 35px;
+    /* The stroke color is already set in the HTML for precision */
+}
+
+/* Styling for the text title */
+.feature-title {
+    font-size: 18px;
+    font-weight: 700; /* Bold text */
+    color: #000000; /* Dark text color */
+    margin: 0;
+    padding-top: 10px;
+}
+
+/* Pagination Dots Styling (Below the boxes) */
+.pagination-dots {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background-color: #cccccc; /* Default gray color for inactive dots */
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+
+.dot.active {
+    background-color: #387A10; /* Darker green for the active dot */
+}
+
+/* --- Responsive Adjustments for smaller screens --- */
+@media (max-width: 1024px) {
+    .container {
+        flex-wrap: wrap; /* Allow boxes to wrap to the next line */
+    }
+
+    .feature-box {
+        flex-basis: 45%; /* Two boxes per row on tablets/laptops */
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column; /* Stack boxes vertically on mobile */
+    }
+
+    .feature-box {
+        max-width: 90%; /* Make boxes wider for better touch area */
+        flex-basis: auto;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+
+
+.banner-section {
+    background: url(image/about-banner.jpg); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 90vh;
+}
+
+
+.banner-section .carousel-item{
+    padding: 3rem 0;
+    height: 90vh;
+}
+
+.banner-section .carousel-caption {
+    top: 30%;
+    bottom: 0;
+    left: 3%;
+    text-align: left;
+    width: 100%;
+}
+
+.banner-section .carousel-caption h3 {
+    padding: 0.5rem 1.rem;
+    background: rgb(36, 36, 73);
+    display: inline;
+}
+
+.banner-section .carousel-caption p{
+    max-width: 30rem;
+    margin-bottom: 2rem;
+    color: #000;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.banner-section .carousel-caption h1 {
+    padding: 0.5rem 1.rem;
+    color: #000;
+}
+
+
+ .banner-section .carousel-caption a {
+    background: green;
+    color: #fff;
+    box-shadow: 2px 2px 5px #00000056;
+    display: inline;
+    padding: 8px 30px;
+    margin: 30px 0;
+    border-radius: 30px;
+    transition: background 0.5;
+ }
+
+
+ .product-section {
+    width: 100%;
+    max-width: 800px; /* Limit the width of the content */
+    text-align: center; /* Center the text content */
+   
+}
+
+.heading {
+    /* Large, bold, dark text for the main heading */
+    font-size: 40px; /* Adjust as needed */
+    font-weight: 700; /* Bold */
+    color: #000080; /* Dark blue/navy color, similar to the image */
+    margin-bottom: 20px;
+    line-height: 1.2;
+     padding: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.description {
+    /* Smaller, regular weight, centered text */
+    font-size: 18px; /* Adjust as needed */
+    font-weight: 400; /* Regular */
+    color: #333333; /* Dark gray for better readability */
+    line-height: 1.5;
+    /* Optional: Limit the width of the paragraph itself for a better centered look */
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+
+.product-grid {
+    display: grid;
+    /* Create 4 equal columns on larger screens */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px; /* Space between products */
+    max-width: 1200px; /* Limit the max width of the grid */
+    margin: 0 auto; /* Center the grid */
+}
+
+/* Individual Product Card */
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0; /* Light gray border for separation */
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    position: relative; /* Needed for positioning the sold-out badge */
+    overflow: hidden; /* Ensures the badge doesn't spill over */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Subtle shadow */
+}
+
+/* Image Styling */
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+    padding: 5px; /* Add padding around the image for the green line effect */
+    border: 1px solid #28a745; /* Green border around image area */
+    border-top: none; /* Remove top border to match the image */
+    border-left: none; /* Remove left border to match the image */
+    border-right: none; /* Remove right border to match the image */
+    color: #2D4A4D;
+}
+
+/* Product Name */
+.product-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin: 10px 0 5px;
+    text-align: left;
+    padding-left: 5px;
+}
+
+/* Price Information */
+.price-info {
+    display: flex;
+    justify-content: flex-start; /* Align prices to the left */
+    align-items: center;
+    margin: 5px 0 15px;
+    padding-left: 5px;
+}
+
+.old-price {
+    font-size: 14px;
+    color: #999;
+    text-decoration: line-through; /* Strikethrough for old price */
+    margin-right: 10px;
+    font-weight: 400;
+}
+
+.current-price {
+    font-size: 16px;
+    color: #28a745; /* Green color for the current price */
+    font-weight: 600;
+}
+
+.unit {
+    font-size: 12px;
+    font-weight: 400;
+}
+
+/* Add to Cart Button */
+.add-to-cart {
+    background-color: #28a745; /* Green background */
+    color: white;
+    border: none;
+    padding: 10px;
+    text-transform: uppercase;
+    font-weight: 700;
+    cursor: pointer;
+    width: calc(100% - 10px); /* Fill the width, minus padding */
+    margin-bottom: 5px;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+.add-to-cart:hover {
+    background-color: #1e7e34; /* Darker green on hover */
+    background: #1A237E;
+    border-color: #2D4A4D;
+}
+
+/* Sold Out Badge Styling */
+.sold-out-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #dc3545; /* Red background */
+    color: white;
+    padding: 3px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 3px;
+    z-index: 10;
+}
+
+/* Optional: Fading effect for sold-out products */
+.sold-out-card {
+    opacity: 0.8;
+}
+
+.sold-out-card .add-to-cart {
+    background-color: #6c757d; /* Gray out button for sold out items */
+    cursor: not-allowed;
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .product-grid {
+        /* Change to 3 columns on medium screens */
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .product-grid {
+        /* Change to 2 columns on small screens */
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .product-grid {
+        /* Change to 1 column on very small screens */
+        grid-template-columns: 1fr;
+    }
+}
+
+.fruit-section {
+    /* Define dimensions for the section */
+    height: 600px; /* Adjust height as needed */
+    width: 100%;
+    
+    /* Set the background image and dark green color */
+    background-color: #0d3630; /* Primary dark green color */
+    
+    /* To incorporate the actual image (background pattern + fruits), use this */
+    background-image: url('image/image\ copy\ 7.png'); /* Replace with your actual image path */
+    background-size: cover; /* Ensures the image covers the entire container */
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    /* Center the content */
+    display: flex;
+    align-items: center; /* Vertically center */
+    justify-content: flex-start; /* Align content to the left */
+    
+    /* Add padding/margin for the content area */
+    padding-left: 10%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* --- Text Content Styling --- */
+.content-container {
+    color: white; /* All text inside is white */
+    z-index: 2; /* Ensure text is above any potential overlays */
+    max-width: 450px;
+    text-align: left;
+}
+
+.daily-essentials {
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}
+
+.sale-headline {
+    font-size: 60px; /* Large font size */
+    font-weight: 900; /* Extra bold */
+    line-height: 1.1;
+    margin: 0 0 30px 0;
+    text-transform: capitalize;
+    color: white;
+}
+
+/* --- Button Styling --- */
+.explore-button {
+    display: inline-block;
+    background-color: #5cb85c; /* Bright green color for the button */
+    color: white;
+    text-decoration: none; /* Remove underline */
+    padding: 12px 25px;
+    border-radius: 50px; /* Rounded pill shape */
+    font-weight: 700;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.explore-button:hover {
+    background-color: #4cae4c; /* Slightly darker green on hover */
+}
+
+/* Responsive adjustment for smaller screens */
+@media (max-width: 768px) {
+    .fruit-section {
+        height: 500px;
+        padding-left: 5%;
+        background-position: 60% center; /* Adjust image position */
+    }
+    
+    .sale-headline {
+        font-size: 40px;
+    }
+}
+
+
+
+/* Import a Google Font to simulate the script style */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
+
+/* Basic setup and container for all badges */
+.badges-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: white; /* Match the background */
+}
+
+.badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 10px;
+    min-width: 150px; /* To make them visible */
+}
+
+/* --- Common Styles --- */
+.script {
+    font-family: 'Dancing Script', cursive; /* Use for the hand-written look */
+    font-weight: 700;
+}
+
+.dark-brown {
+    color: #4A3A2F; /* Used for the main text */
+}
+
+.green {
+    color: #5BA726; /* Used for leaves and accents */
+}
+
+/* --- Leaf Icon Styles (Using pseudo-elements for simple shapes) --- */
+.icon::before,
+.icon::after {
+    content: '';
+    position: absolute;
+    background-color: #5BA726;
+    border-radius: 50%;
+    transform: rotate(45deg);
+}
+
+/* 1. Vegan Badge */
+.vegan-badge {
+    flex-direction: row;
+    align-items: center;
+}
+
+.vegan-badge .text {
+    font-family: 'Dancing Script', cursive; /* Applying script font directly */
+    font-size: 40px;
+    color: #4A3A2F;
+    margin-left: 5px;
+}
+
+/* Simple leaf design for Vegan */
+.vegan-badge .icon {
+    position: relative;
+    width: 50px;
+    height: 40px;
+}
+
+.vegan-badge .icon::before {
+    width: 20px;
+    height: 35px;
+    top: 0;
+    left: 0;
+}
+
+.vegan-badge .icon::after {
+    width: 25px;
+    height: 40px;
+    top: 5px;
+    left: 15px;
+}
+
+
+/* 2. Bio Product Badge */
+.bio-product-badge .icon {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    margin-bottom: -10px; /* Overlap with text */
+}
+
+/* Simple leaf design for Bio Product */
+.bio-product-badge .icon::before {
+    width: 10px;
+    height: 15px;
+    top: 0;
+    left: 10px;
+    transform: rotate(30deg);
+}
+
+.bio-product-badge .text.script {
+    font-size: 36px;
+    color: #4A3A2F;
+    line-height: 1;
+}
+
+.bio-product-badge .text.product {
+    font-size: 16px;
+    font-weight: bold;
+    color: #4A3A2F;
+    border-bottom: 3px solid #5BA726; /* Green underline */
+    padding-bottom: 2px;
+}
+
+
+/* 3. Gluten Free Badge */
+.gluten-free-badge {
+    margin-top: 20px;
+}
+
+.gluten-free-badge .main-text {
+    font-size: 50px;
+    color: #4A3A2F;
+    line-height: 1;
+    margin-bottom: -15px; /* Overlap with ribbon */
+    z-index: 1; /* Keep text on top */
+}
+
+/* Ribbon Styles for Gluten Free */
+.gluten-free-badge .ribbon {
+    background-color: #5BA726;
+    color: white;
+    padding: 5px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    position: relative;
+    margin-top: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Faux tails for the ribbon using pseudo-elements */
+.gluten-free-badge .ribbon::before,
+.gluten-free-badge .ribbon::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 0;
+    height: 0;
+    border-top: 15px solid #5BA726;
+    border-bottom: 15px solid #5BA726;
+}
+
+.gluten-free-badge .ribbon::before {
+    left: -15px;
+    border-left: 15px solid transparent;
+}
+
+.gluten-free-badge .ribbon::after {
+    right: -15px;
+    border-right: 15px solid transparent;
+}
+
+
+/* 4. Eco Friendly Badge */
+.eco-friendly-badge {
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+.eco-friendly-badge .icon {
+    position: relative;
+    width: 30px;
+    height: 20px;
+    margin-right: 5px;
+    margin-bottom: 2px;
+}
+
+/* Simple leaf design for Eco Friendly */
+.eco-friendly-badge .icon::before {
+    width: 15px;
+    height: 20px;
+    top: 0;
+    left: 0;
+    transform: rotate(30deg);
+}
+
+.eco-friendly-badge .text.script {
+    font-size: 38px;
+    color: #4A3A2F;
+    line-height: 1;
+}
+
+.eco-friendly-badge .friendly-text {
+    font-size: 20px;
+    font-family: 'Dancing Script', cursive; /* Script font for the whole phrase */
+    color: #5BA726;
+    margin-top: -10px;
+    margin-left: 5px;
+    align-self: flex-start;
+}
+
+
+/* 5. 100% Natural Product Badge */
+.natural-product-badge {
+    position: relative;
+    padding-top: 50px; /* Space for the top circle */
+}
+
+.natural-product-badge .circle {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 2px solid #5BA726;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Faux leaves for the circle using ::before and ::after */
+.natural-product-badge .circle::before,
+.natural-product-badge .circle::after {
+    content: '';
+    position: absolute;
+    background-color: #5BA726;
+    border-radius: 50%;
+}
+
+.natural-product-badge .circle::before {
+    width: 25px;
+    height: 40px;
+    top: -15px;
+    left: 10px;
+    transform: rotate(45deg);
+}
+
+.natural-product-badge .circle::after {
+    width: 20px;
+    height: 35px;
+    top: -10px;
+    left: -5px;
+    transform: rotate(-15deg);
+}
+
+.natural-product-badge .percentage {
+    font-size: 14px;
+    font-weight: bold;
+    color: #5BA726;
+}
+
+.natural-product-badge .natural-text {
+    font-size: 40px;
+    color: #4A3A2F;
+    line-height: 1.1;
+    text-align: center;
+    margin-top: -10px;
+}
+
+.natural-product-badge .product-label {
+    font-size: 12px;
+    font-weight: bold;
+    color: #5BA726;
+}
+
+
+/* Google Font Import - To simulate the bold, modern font */
+/* I'll use 'Poppins' for a similar bold, sans-serif look */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+
+/* --- Container Styles (Center Alignment) --- */
+.customer-section-container {
+    /* Text-align center centers the inline content (text) */
+    text-align: center;
+    
+    /* Optional: Set a maximum width for the text block like in most websites */
+    max-width: 700px;
+    
+    /* Centers the entire container block on the page */
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+}
+
+/* --- Heading Styles --- */
+.section-heading {
+    /* Simulating the bold, dark navy color */
+    color: #1A237E; 
+    
+    /* Using Poppins (or a similar fallback) for the heavy look */
+    font-family: 'Poppins', sans-serif;
+    
+    /* Making it extra bold */
+    font-weight: 800;
+    
+    /* Adjusting size for desktop view */
+    font-size: 48px;
+    
+    /* Removing default margin bottom */
+    margin-bottom: 15px;
+}
+
+/* --- Description Paragraph Styles --- */
+.section-description {
+    /* Standard font style and color */
+    color: #444444; 
+    font-family: Arial, sans-serif;
+    
+    /* Font size suitable for a description */
+    font-size: 18px;
+    
+    /* Adjusting line height for better readability */
+    line-height: 1.6;
+    
+    /* Removing default top margin */
+    margin-top: 0;
+}
+
+
+/* Import Google Font for the script look (used in previous examples) */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
+
+/* --- 1. Section Container (Centering and Background) --- */
+.testimonial-section {
+    /* Use Flexbox to align content and handle the two columns */
+    display: flex;
+    justify-content: center; /* Center the whole content block horizontally */
+    align-items: center;
+    
+    /* Set the green background color */
+    background-color: #388E3C; /* A rich, deep green */
+    
+    /* Set a reasonable width and padding for the section */
+    max-width: 1000px;
+    margin: 40px auto; /* Centers the whole block on the page */
+    padding: 20px;
+}
+
+/* --- 2. Text Content (Left Column) --- */
+.testimonial-text-content {
+    flex: 1; /* Takes up 50% of the space */
+    padding: 40px;
+    text-align: center;
+    color: white; /* All text color is white/off-white */
+}
+
+/* --- 3. Logo/Badge Styling --- */
+.logo-container {
+    margin-bottom: 25px;
+}
+
+.eco-friendly-logo {
+    display: inline-block;
+    font-family: 'Dancing Script', cursive;
+    font-weight: 700;
+    color: white; /* Logo text color */
+    position: relative;
+    padding-left: 20px; /* Space for the leaf */
+}
+
+.eco-friendly-logo .leaf {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    /* Create a faux leaf shape using CSS for simplicity */
+    border-radius: 50%;
+    background-color: #A2CF6E; /* Light green for the leaf */
+    transform: rotate(30deg);
+    width: 15px;
+    height: 25px;
+}
+
+.eco-friendly-logo .eco-text {
+    font-size: 28px;
+    line-height: 1;
+}
+
+.eco-friendly-logo .friendly-text {
+    font-size: 16px;
+    display: block;
+    margin-top: -8px;
+    text-align: left;
+}
+
+
+/* --- 4. Quote Styling --- */
+.quote {
+    font-size: 18px;
+    line-height: 1.6;
+    font-style: italic; /* Match the italic look of the original */
+    margin: 20px auto 30px auto; /* Centers the blockquote within the container */
+    max-width: 90%;
+    padding: 0;
+    border: none;
+}
+
+/* --- 5. Customer Info Styling --- */
+.customer-name {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.customer-title {
+    font-size: 14px;
+    margin-top: 0;
+    opacity: 0.8; /* Slightly lighter than the name */
+}
+
+/* --- 6. Image Content (Right Column) --- */
+.testimonial-image-content {
+    flex: 1; /* Takes up 50% of the space */
+    padding: 0; /* Remove padding to keep the image flush with the border */
+    /* Add a small white border around the image container */
+    border: 15px solid white; 
+    line-height: 0; /* Important to remove extra space below the image */
+}
+
+.customer-photo {
+    /* Make the image fill its container */
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Responsive Adjustments (Optional but Recommended) --- */
+@media (max-width: 768px) {
+    .testimonial-section {
+        flex-direction: column; /* Stack the columns vertically on smaller screens */
+    }
+    
+    .testimonial-image-content {
+        order: -1; /* Move the image to the top on mobile */
+        width: 100%;
+        border: none; /* Remove border on small screens */
+    }
+    
+    .testimonial-text-content {
+        padding: 20px;
+    }
+}
+
+
+/* Import Google Font - Using 'Poppins' again for the strong, bold header text */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&display=swap');
+
+/* --- 1. Main Banner Container --- */
+.cta-banner {
+    position: relative; /* Essential for positioning the leaves and content */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px; /* Set a substantial height for the banner */
+    
+    /* Dark Blue/Teal Background Color */
+    background-color: #2D4A4D; 
+    
+    /* Optional: Add a subtle textured look using a radial gradient (like the faint dots) */
+    background-image: radial-gradient(circle, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 8px 8px;
+
+    overflow: hidden; /* Ensures floating leaves don't overflow the main container */
+}
+
+/* --- 2. Background Overlay (Simulates the dark blurred image) --- */
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* You would typically use a background-image here and apply a filter: blur() */
+    /* background-image: url('path/to/blurred/tomato_bg.jpg'); */
+    /* filter: brightness(0.5) blur(3px); */
+    /* For now, just a dark overlay */
+    background-color: rgba(0, 0, 0, 0.1); 
+    z-index: 1; 
+}
+
+/* --- 3. CTA Content (Header and Button) --- */
+.cta-content {
+    position: relative;
+    z-index: 10; /* Keep content on top of decorations */
+    text-align: center;
+    color: white;
+}
+
+/* --- 4. Heading Style --- */
+.cta-heading {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 48px; /* Large, bold font */
+    line-height: 1.2;
+    margin-bottom: 30px;
+    color: white;
+    /* Optional: Slight text shadow for prominence */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* --- 5. Button Style --- */
+.cta-button {
+    display: inline-block;
+    padding: 12px 30px;
+    
+    /* Green Gradient Background */
+    background: linear-gradient(to right, #4CAF50, #66BB6A); 
+    
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.cta-button:hover {
+    background: linear-gradient(to right, #66BB6A, #4CAF50); /* Subtle hover effect */
+}
+
+/* --- 6. Leaf Decorations (Positioning the Images) --- */
+.leaf-deco {
+    position: absolute;
+    z-index: 5; /* Between the background and the main content */
+    width: 250px; /* Size of the decorative image area */
+    height: 100%; /* Spans the full height of the banner */
+    pointer-events: none; /* Prevents decorations from blocking button clicks */
+}
+
+.leaf-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.left-leaf {
+    left: 0; /* Align to the left edge */
+    top: 0;
+    transform: translateX(-50px); /* Push slightly off the screen for the cut-off effect */
+}
+
+.right-leaf {
+    right: 0; /* Align to the right edge */
+    top: 0;
+    /* Flip the image horizontally if needed, and push slightly off-screen */
+    transform: translateX(50px) scaleX(-1); 
+}
+
+/* Import Google Font - Using Poppins for a clean, bold look */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Roboto&display=swap');
+
+/* --- 1. Main Section Styling --- */
+.news-section {
+    padding: 50px 20px;
+    background-color: white; 
+}
+
+/* --- 2. Header Section (Remains Centered) --- */
+.section-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 50px auto; /* Center the header block */
+}
+
+.section-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 40px;
+    color: #1A237E; 
+    margin-bottom: 10px;
+}
+
+.section-description {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* --- 3. Post Card Container (KEY CHANGE: Aligns card to the left) --- */
+.post-card-container {
+    /* Flexbox को हटाया गया या left-align किया गया */
+    text-align: left; /* Ensures block-level content inside aligns left if margin is used */
+    
+    /* Optional: If the whole section has a max-width, this ensures the card container aligns left within it */
+    max-width: 900px; /* Example max width for the content area */
+    margin: 0 auto; /* Center the container itself, but content inside will align left */
+}
+
+/* --- 4. Individual Post Card --- */
+.post-card {
+    background-color: white;
+    border: 1px solid #eee;
+    padding: 25px;
+    width: 100%;
+    max-width: 350px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    
+    /* KEY CHANGE: Ensures the card itself is aligned to the left side of its container */
+    margin-left: 0; 
+    margin-right: auto;
+}
+
+/* --- 5. Metadata (Date and Comments) --- */
+.post-meta {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #5BA726; 
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+}
+
+.date-item {
+    margin-right: 20px;
+}
+
+.icon {
+    font-size: 16px;
+    margin-right: 5px;
+}
+
+/* --- 6. Post Title --- */
+.post-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: #1A237E;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* --- 7. Read More Button --- */
+.read-more-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #5BA726; 
+    color: white;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.read-more-button:hover {
+    background-color: #4CAF50;
+}
+
+
+/* Import a Font for Titles (Using Poppins again for a bold, clean look) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Roboto&display=swap');
+
+/* --- General Footer Styling --- */
+.main-footer {
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    background-color: #1A3434; /* Dark Teal/Green background for the main section */
+    position: relative;
+    overflow: hidden; /* To handle the curved top and background details */
+}
+
+/* Background Texture Simulation (Optional: You would use a background image for perfect match) */
+.main-footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* This simulates the blurred vegetable outlines in the background */
+    background-image: repeating-linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.03) 0,
+        rgba(255, 255, 255, 0.03) 1px,
+        transparent 1px,
+        transparent 50px
+    );
+    opacity: 0.8;
+    z-index: 1;
+}
+
+/* Curved Top Edge Simulation */
+.main-footer::after {
+    content: '';
+    position: absolute;
+    top: -50px; /* Moves the curve slightly off-screen */
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: #1A3434; /* Same color as the footer */
+    border-radius: 0 0 50% 50% / 0 0 100px 100px; /* Creates the concave curve */
+    z-index: 2;
+}
+
+
+/* --- Top Section (Columns) --- */
+.footer-top-section {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 80px auto 40px auto; /* Adjust margin for the curve and spacing */
+    padding: 20px;
+    position: relative;
+    z-index: 10; /* Keep content above the background effects */
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+    padding: 0 20px;
+}
+
+.footer-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: white; 
+}
+
+/* --- Links Styling --- */
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #92DD53; /* Light green hover color */
+}
+
+/* --- Social Icons Styling (Contact Column) --- */
+.social-icons {
+    display: flex;
+    margin-top: 20px;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: white; /* White circle background */
+    color: #1A3434; /* Dark icon color */
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.social-icon:hover {
+    background-color: #92DD53; /* Light green on hover */
+    color: white;
+}
+
+/* --- Copyright Bar --- */
+.footer-copyright {
+    background-color: #5BA726; /* Solid Green bar */
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+    position: relative;
+    z-index: 10;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 850px) {
+    .footer-top-section {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 50px;
+    }
+    
+    .footer-column {
+        min-width: 100%;
+        margin-bottom: 30px;
+    }
+}
+
+/* From Uiverse.io by vinodjangid07 */ 
+.card {
+  width: fit-content;
+  height: fit-content;
+  background-color: rgb(238, 238, 238);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 25px;
+  gap: 20px;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.055);
+}
+
+/* for all social containers*/
+.socialContainer {
+  width: 52px;
+  height: 52px;
+  background-color: rgb(44, 44, 44);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition-duration: .3s;
+}
+/* instagram*/
+.containerOne:hover {
+  background-color: #d62976;
+  transition-duration: .3s;
+}
+/* twitter*/
+.containerTwo:hover {
+  background-color: #00acee;
+  transition-duration: .3s;
+}
+/* linkdin*/
+.containerThree:hover {
+  background-color: #0072b1;
+  transition-duration: .3s;
+}
+/* Whatsapp*/
+.containerFour:hover {
+  background-color: #128C7E;
+  transition-duration: .3s;
+}
+
+.socialContainer:active {
+  transform: scale(0.9);
+  transition-duration: .3s;
+}
+
+.socialSvg {
+  width: 17px;
+}
+
+.socialSvg path {
+  fill: rgb(255, 255, 255);
+}
+
+.socialContainer:hover .socialSvg {
+  animation: slide-in-top 0.3s both;
+}
+
+@keyframes slide-in-top {
+  0% {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
